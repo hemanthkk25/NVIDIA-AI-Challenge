@@ -11,3 +11,4 @@ percentage = (total / 500) * 100
 
 print("Total Marks:", total, "/ 500")
 print("Percentage:", round(percentage, 2), "%")
+
